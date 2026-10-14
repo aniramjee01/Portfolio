@@ -1,1 +1,290 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Anirudh’s engineering notebook: projects, journal, and AI learning log."><title>Weekly Engineering Journal | Ani’s Engineering Notebook</title><link rel="stylesheet" href="css/styles.css"><script src="js/script.js" defer></script></head><body data-page="journal.html"><div class="site-shell"><header class="topbar"><a href="index.html" class="brand"><span class="brand-symbol">A<span>.</span></span><span>ANI <small>/ ENGINEERING NOTEBOOK</small></span></a><button class="menu-btn" id="menuToggle" aria-expanded="false" aria-controls="siteNav">☰ <span>Menu</span></button><nav id="siteNav" aria-label="Main navigation"><a href="index.html" class="" >Home</a><a href="journal.html" class="active" aria-current="page">Journal</a><a href="ai-log.html" class="" >AI Log</a><a href="projects.html" class="" >Projects</a><a href="about.html" class="" >About Me</a></nav><button id="themeToggle" class="theme-button" aria-label="Switch color theme">☀️ Light</button></header><main><div class="page-title"><div class="eyebrow">// BUILD · LEARN · IMPROVE</div><h1>Weekly Engineering Journal</h1><p>A record of what I tried, what worked, and what I learned.</p></div><div class="toolbar"><p class="muted">My progress, challenges, lessons, and goals — one week at a time.</p><label class="search-wrap">Search journal <input id="journalSearch" type="search" placeholder="Search weeks and topics..." aria-label="Search journal entries"></label></div><div id="journalList" class="journal-list"><article class="glass journal-card"><div class="journal-top"><span class="eyebrow">WEEK 01</span><span class="pill small">Engineering progress</span></div><h2>Week 1</h2><div class="journal-fields"><div class="journal-field"><strong>Goals:</strong><p>Create my portfolio website.</p></div><div class="journal-field"><strong>Accomplishments:</strong><p>I created the main pages for my website and connected them together.</p></div><div class="journal-field"><strong>Biggest Challenge:</strong><p>Learning how HTML pages, CSS files, and folders connect together.</p></div><div class="journal-field"><strong>What I Learned:</strong><p>I learned more about HTML, CSS, navigation links, and website file organization.</p></div><div class="journal-field"><strong>Goal for Next Week:</strong><p>Improve my website design and add more features.</p></div></div></article><article class="glass journal-card"><div class="journal-top"><span class="eyebrow">WEEK 02</span><span class="pill small">Engineering progress</span></div><h2>Week 2</h2><div class="journal-fields"><div class="journal-field"><strong>Goals:</strong><p>Improve the design of my Engineering Notebook.</p></div><div class="journal-field"><strong>Accomplishments:</strong><p>Added a new engineering theme, animations, and an About Me page.</p></div><div class="journal-field"><strong>Biggest Challenge:</strong><p>Getting the CSS to work correctly on every page.</p></div><div class="journal-field"><strong>What I Learned:</strong><p>I learned how one CSS file can control the design of multiple HTML pages.</p></div><div class="journal-field"><strong>Goal for Next Week:</strong><p>Add more projects and improve my JavaScript skills.</p></div></div></article><article class="glass journal-card"><div class="journal-top"><span class="eyebrow">WEEK 03</span><span class="pill small">Engineering progress</span></div><h2>Week 3</h2><div class="journal-fields"><div class="journal-field"><strong>Goals:</strong><p>Started strong with making startes to the FHS Spirit shop, and getting all the needed information and accses I would need to compleate this.</p></div><div class="journal-field"><strong>Accomplishments:</strong><p>Created the file and started HTML for the page. animations, and an About us page.</p></div><div class="journal-field"><strong>Biggest Challenge:</strong><p>Getting the CSS to work correctly on every page. still wont work :</p></div><div class="journal-field"><strong>What I Learned:</strong><p>I learned how Each one of the images can be coded and each one can do something new everytime I check.</p></div><div class="journal-field"><strong>Goal for Next Week:</strong><p>Add the API and payment thing and Test how it will work and finalize things.</p></div></div></article><article class="glass journal-card"><div class="journal-top"><span class="eyebrow">WEEK 04</span><span class="pill small">Engineering progress</span></div><h2>Week 4</h2><div class="journal-fields"><div class="journal-field"><strong>Goals:</strong><p>Continue building the FHS Spirit Shop website, improve the layout, and make the overall page more organized.</p></div><div class="journal-field"><strong>Accomplishments:</strong><p>Created the main layout for the website and got the CSS working across the page. I also made specific areas for different content and continued working on the inventory system.</p></div><div class="journal-field"><strong>Biggest Challenge:</strong><p>Making everything on the page flow together correctly while working with the inventory system and CSS.</p></div><div class="journal-field"><strong>What I Learned:</strong><p>I learned more about organizing a website with HTML and CSS and how different parts of the inventory system can connect to the page.</p></div><div class="journal-field"><strong>Goal for Next Week:</strong><p>Improve the inventory system, finish the overall layout of the page, and make everything flow better. I also plan to start connecting the API to the website and, if time allows, begin working on the ordering system.</p></div></div></article></div><p id="journalEmpty" class="empty" hidden>No matching journal entries.</p></main><footer><span>© <span id="year"></span> Anirudh Ramjee · Built with HTML, CSS & JavaScript</span><span>Still learning. Always building. ⚙️</span></footer></div></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Anirudh's Engineering Notebook weekly journal.">
+  <title>Weekly Engineering Journal | Ani's Engineering Notebook</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body data-page="journal.html">
+<div class="site-shell">
+
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-symbol">A<span>.</span></span>
+      <span>ANI<small>/ ENGINEERING NOTEBOOK</small></span>
+    </a>
+
+    <button class="menu-btn" id="menuToggle"
+      aria-controls="siteNav" aria-expanded="false">
+      ☰ <span>Menu</span>
+    </button>
+
+    <nav id="siteNav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="journal.html" class="active" aria-current="page">Journal</a>
+      <a href="ai-log.html">AI Log</a>
+      <a href="projects.html">Projects</a>
+      <a href="about.html">About Me</a>
+    </nav>
+
+    <button class="theme-button" id="themeToggle"
+      aria-label="Switch color theme">☀️ Light</button>
+  </header>
+
+  <main>
+    <div class="page-title">
+      <div class="eyebrow">// BUILD · LEARN · IMPROVE</div>
+      <h1>Weekly Engineering Journal</h1>
+      <p>A record of what I tried, what worked, and what I learned.</p>
+    </div>
+
+    <div class="toolbar">
+      <p class="muted">
+        My progress, challenges, lessons, and goals — one week at a time.
+      </p>
+      <label class="search-wrap">
+        Search journal
+        <input type="search" id="journalSearch"
+          placeholder="Search weeks and topics..."
+          aria-label="Search journal entries">
+      </label>
+    </div>
+
+    <div class="journal-list" id="journalList">
+
+      <!-- WEEK 1 -->
+      <article class="glass journal-card">
+        <div class="journal-top">
+          <span class="eyebrow">WEEK 01</span>
+          <span class="pill small">Engineering progress</span>
+        </div>
+        <h2>Week 1</h2>
+        <div class="journal-fields">
+          <div class="journal-field">
+            <strong>Goals:</strong>
+            <p>Create my portfolio website.</p>
+          </div>
+          <div class="journal-field">
+            <strong>Accomplishments:</strong>
+            <p>I created the main pages for my website and connected them together.</p>
+          </div>
+          <div class="journal-field">
+            <strong>Biggest Challenge:</strong>
+            <p>Learning how HTML pages, CSS files, and folders connect together.</p>
+          </div>
+          <div class="journal-field">
+            <strong>What I Learned:</strong>
+            <p>I learned more about HTML, CSS, navigation links, and website file organization.</p>
+          </div>
+          <div class="journal-field">
+            <strong>Goal for Next Week:</strong>
+            <p>Improve my website design and add more features.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- WEEK 2 -->
+      <article class="glass journal-card">
+        <div class="journal-top">
+          <span class="eyebrow">WEEK 02</span>
+          <span class="pill small">Engineering progress</span>
+        </div>
+        <h2>Week 2</h2>
+        <div class="journal-fields">
+          <div class="journal-field">
+            <strong>Goals:</strong>
+            <p>Improve the design of my Engineering Notebook.</p>
+          </div>
+          <div class="journal-field">
+            <strong>Accomplishments:</strong>
+            <p>Added a new engineering theme, animations, and an About Me page.</p>
+          </div>
+          <div class="journal-field">
+            <strong>Biggest Challenge:</strong>
+            <p>Getting the CSS to work correctly on every page.</p>
+          </div>
+          <div class="journal-field">
+            <strong>What I Learned:</strong>
+            <p>I learned how one CSS file can control the design of multiple HTML pages.</p>
+          </div>
+          <div class="journal-field">
+            <strong>Goal for Next Week:</strong>
+            <p>Add more projects and improve my JavaScript skills.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- WEEK 3 -->
+      <article class="glass journal-card">
+        <div class="journal-top">
+          <span class="eyebrow">WEEK 03</span>
+          <span class="pill small">Engineering progress</span>
+        </div>
+        <h2>Week 3</h2>
+        <div class="journal-fields">
+          <div class="journal-field">
+            <strong>Goals:</strong>
+            <p>Started strong with making startes to the FHS Spirit shop, and getting all the needed information and accses I would need to compleate this.</p>
+          </div>
+          <div class="journal-field">
+            <strong>Accomplishments:</strong>
+            <p>Created the file and started HTML for the page. animations, and an About us page.</p>
+          </div>
+          <div class="journal-field">
+            <strong>Biggest Challenge:</strong>
+            <p>Getting the CSS to work correctly on every page. still wont work :</p>
+          </div>
+          <div class="journal-field">
+            <strong>What I Learned:</strong>
+            <p>I learned how Each one of the images can be coded and each one can do something new everytime I check.</p>
+          </div>
+          <div class="journal-field">
+            <strong>Goal for Next Week:</strong>
+            <p>Add the API and payment thing and Test how it will work and finalize things.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- WEEK 4 -->
+      <article class="glass journal-card">
+        <div class="journal-top">
+          <span class="eyebrow">WEEK 04</span>
+          <span class="pill small">Engineering progress</span>
+        </div>
+        <h2>Week 4</h2>
+        <div class="journal-fields">
+          <div class="journal-field">
+            <strong>Goals:</strong>
+            <p>Continue building the FHS Spirit Shop website, improve the layout, and make the overall page more organized.</p>
+          </div>
+          <div class="journal-field">
+            <strong>Accomplishments:</strong>
+            <p>Created the main layout for the website and got the CSS working across the page. I also made specific areas for different content and continued working on the inventory system.</p>
+          </div>
+          <div class="journal-field">
+            <strong>Biggest Challenge:</strong>
+            <p>Making everything on the page flow together correctly while working with the inventory system and CSS.</p>
+          </div>
+          <div class="journal-field">
+            <strong>What I Learned:</strong>
+            <p>I learned more about organizing a website with HTML and CSS and how different parts of the inventory system can connect to the page.</p>
+          </div>
+          <div class="journal-field">
+            <strong>Goal for Next Week:</strong>
+            <p>Improve the inventory system, finish the overall layout of the page, and make everything flow better. I also plan to start connecting the API to the website and, if time allows, begin working on the ordering system.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- WEEK 5 -->
+      <article class="glass journal-card">
+        <div class="journal-top">
+          <span class="eyebrow">WEEK 05</span>
+          <span class="pill small">Engineering progress</span>
+        </div>
+        <h2>Week 5</h2>
+        <div class="journal-fields">
+          <div class="journal-field">
+            <strong>Goals:</strong>
+            <p>Add pictures to the website and fix up a few sections that needed more work.</p>
+          </div>
+          <div class="journal-field">
+            <strong>Accomplishments:</strong>
+            <p>I added more pictures and rescanned some of the images so they looked better on the site. I also moved a few things around to make it look cleaner.</p>
+          </div>
+          <div class="journal-field">
+            <strong>Biggest Challenge:</strong>
+            <p>Getting the pictures to fit right without messing up the layout.</p>
+          </div>
+          <div class="journal-field">
+            <strong>What I Learned:</strong>
+            <p>I learned more about image sizes and how to make pictures look better on a webpage.</p>
+          </div>
+          <div class="journal-field">
+            <strong>Goal for Next Week:</strong>
+            <p>Set up my GitHub and make it easier to keep track of all my code.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- WEEK 6 -->
+      <article class="glass journal-card">
+        <div class="journal-top">
+          <span class="eyebrow">WEEK 06</span>
+          <span class="pill small">Engineering progress</span>
+        </div>
+        <h2>Week 6</h2>
+        <div class="journal-fields">
+          <div class="journal-field">
+            <strong>Goals:</strong>
+            <p>Create a GitHub and get my website files organized.</p>
+          </div>
+          <div class="journal-field">
+            <strong>Accomplishments:</strong>
+            <p>I made a new GitHub and started adding my code so I could keep my projects in one place.</p>
+          </div>
+          <div class="journal-field">
+            <strong>Biggest Challenge:</strong>
+            <p>Figuring out how repositories work and making sure the right files got uploaded.</p>
+          </div>
+          <div class="journal-field">
+            <strong>What I Learned:</strong>
+            <p>I learned how GitHub helps save different versions of my work and makes sharing projects easier.</p>
+          </div>
+          <div class="journal-field">
+            <strong>Goal for Next Week:</strong>
+            <p>Work on connecting everything to Firebase and test how it works with the website.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- WEEK 7 -->
+      <article class="glass journal-card">
+        <div class="journal-top">
+          <span class="eyebrow">WEEK 07</span>
+          <span class="pill small">Engineering progress</span>
+        </div>
+        <h2>Week 7</h2>
+        <div class="journal-fields">
+          <div class="journal-field">
+            <strong>Goals:</strong>
+            <p>Connect the website to Firebase and make sure the pages and features work together.</p>
+          </div>
+          <div class="journal-field">
+            <strong>Accomplishments:</strong>
+            <p>I worked on connecting everything to Firebase and also asked ChatGPT for help redesigning parts of my engineering notebook. I updated the layout and looked at what needed to be fixed.</p>
+          </div>
+          <div class="journal-field">
+            <strong>Biggest Challenge:</strong>
+            <p>Getting everything to connect correctly and figuring out why some parts worked while others did not.</p>
+          </div>
+          <div class="journal-field">
+            <strong>What I Learned:</strong>
+            <p>I learned more about Firebase, how the front end connects to other services, and how to ask more specific questions when I need coding help.</p>
+          </div>
+          <div class="journal-field">
+            <strong>Goal for Next Week:</strong>
+            <p>Test the Firebase connection and all the main features, fix anything that is not working, and keep improving the website.</p>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="empty" id="journalEmpty" hidden>
+      No matching journal entries.
+    </p>
+  </main>
+
+  <footer>
+    <span>&copy; <span id="year"></span> Anirudh Ramjee · Built with HTML, CSS &amp; JavaScript</span>
+    <span>Still learning. Always building. ⚙️</span>
+  </footer>
+</div>
+</body>
+</html>
