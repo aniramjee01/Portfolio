@@ -1,1 +1,166 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Anirudh’s engineering notebook: projects, journal, and AI learning log."><title>AI Engineering Log | Ani’s Engineering Notebook</title><link rel="stylesheet" href="css/styles.css"><script src="js/script.js" defer></script></head><body data-page="ai-log.html"><div class="site-shell"><header class="topbar"><a href="index.html" class="brand"><span class="brand-symbol">A<span>.</span></span><span>ANI <small>/ ENGINEERING NOTEBOOK</small></span></a><button class="menu-btn" id="menuToggle" aria-expanded="false" aria-controls="siteNav">☰ <span>Menu</span></button><nav id="siteNav" aria-label="Main navigation"><a href="index.html" class="" >Home</a><a href="journal.html" class="" >Journal</a><a href="ai-log.html" class="active" aria-current="page">AI Log</a><a href="projects.html" class="" >Projects</a><a href="about.html" class="" >About Me</a></nav><button id="themeToggle" class="theme-button" aria-label="Switch color theme">☀️ Light</button></header><main><div class="page-title"><div class="eyebrow">// BUILD · LEARN · IMPROVE</div><h1>AI Engineering Log</h1><p>A record of how AI helps me code, troubleshoot, and learn — and where it gets things wrong.</p></div><section class="glass form-panel"><div class="section-head"><div><h2>Add an AI entry</h2><p class="muted">Write down what you asked, what AI suggested, and what you actually learned.</p></div></div><form id="aiForm"><div class="form-grid"><label>Date<input required id="logDate" type="date"></label><label>Goal<input required maxlength="160" id="goal" type="text" placeholder="What are you trying to do?"></label><label class="wide">What did you ask AI?<textarea id="prompt" rows="3" placeholder="The prompt you used..."></textarea></label><label class="wide">What did AI recommend?<textarea id="recommendation" rows="3" placeholder="AI's suggestions..."></textarea></label><label class="wide">What did you actually do?<textarea id="action" rows="3" placeholder="The steps you took..."></textarea></label><label>Was AI correct?<select id="correct"><option value="Not sure">Not sure</option><option value="Yes">Yes</option><option value="Partially">Partially</option><option value="No">No</option></select></label><label class="wide">What did you learn?<textarea id="learned" rows="3" placeholder="Something you learned..."></textarea></label></div><div class="actions"><button class="button primary" type="submit">+ Save entry</button><button class="button secondary" type="reset">Clear form</button></div><p id="logStatus" role="status" aria-live="polite" class="muted"></p></form></section><section class="section"><div class="section-head"><div><h2>My AI entries <span class="count" id="entryCount">0</span></h2><p class="muted">Entries are saved in this browser on this device, not on a server.</p></div><button type="button" id="exportEntries" class="button small secondary">Export entries ↓</button></div><div class="toolbar"><label class="search-wrap">Search entries <input id="entrySearch" type="search" placeholder="Search saved entries..." aria-label="Search saved entries"></label></div><div id="entries" class="entry-list"></div><p id="entryEmpty" class="empty">No entries yet. Add your first one above!</p></section></main><footer><span>© <span id="year"></span> Anirudh Ramjee · Built with HTML, CSS & JavaScript</span><span>Still learning. Always building. ⚙️</span></footer></div></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Engineering AI learning log.">
+  <title>AI Engineering Log | Ani's Engineering Notebook</title>
+  <link href="css/styles.css" rel="stylesheet">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body data-page="ai-log.html">
+<div class="site-shell">
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-symbol">A<span>.</span></span>
+      <span>ANI<small>/ ENGINEERING NOTEBOOK</small></span>
+    </a>
+
+    <button class="menu-btn" id="menuToggle"
+      aria-controls="siteNav" aria-expanded="false">
+      ☰ <span>Menu</span>
+    </button>
+
+    <nav id="siteNav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="journal.html">Journal</a>
+      <a href="ai-log.html" class="active" aria-current="page">AI Log</a>
+      <a href="projects.html">Projects</a>
+      <a href="about.html">About Me</a>
+    </nav>
+
+    <button class="theme-button" id="themeToggle"
+      aria-label="Switch color theme">☀️ Light</button>
+  </header>
+
+  <main>
+    <div class="page-title">
+      <div class="eyebrow">// BUILD · LEARN · IMPROVE</div>
+      <h1>AI Engineering Log</h1>
+      <p>
+        A record of how AI helps me code, troubleshoot,
+        and learn — and where it gets things wrong.
+      </p>
+    </div>
+
+    <section class="glass form-panel">
+      <div class="section-head">
+        <div>
+          <h2>Add an AI entry</h2>
+          <p class="muted">
+            Write down what you asked, what AI suggested,
+            and what you actually learned.
+          </p>
+        </div>
+      </div>
+
+      <form id="aiForm">
+        <div class="form-grid">
+          <label>
+            Date
+            <input id="logDate" type="date" required>
+          </label>
+
+          <label>
+            Goal
+            <input id="goal" type="text" required maxlength="160"
+              placeholder="What are you trying to do?">
+          </label>
+
+          <label class="wide">
+            What did you ask AI?
+            <textarea id="prompt" rows="3"
+              placeholder="The prompt you used..."></textarea>
+          </label>
+
+          <label class="wide">
+            What did AI recommend?
+            <textarea id="recommendation" rows="3"
+              placeholder="AI's suggestions..."></textarea>
+          </label>
+
+          <label class="wide">
+            What did you actually do?
+            <textarea id="action" rows="3"
+              placeholder="The steps you took..."></textarea>
+          </label>
+
+          <label>
+            Was AI correct?
+            <select id="correct">
+              <option value="Not sure">Not sure</option>
+              <option value="Yes">Yes</option>
+              <option value="Partially">Partially</option>
+              <option value="No">No</option>
+            </select>
+          </label>
+
+          <label class="wide">
+            What did you learn?
+            <textarea id="learned" rows="3"
+              placeholder="Something you learned..."></textarea>
+          </label>
+        </div>
+
+        <div class="actions">
+          <button class="button primary" type="submit">
+            + Save entry
+          </button>
+          <button class="button secondary" type="reset">
+            Clear form
+          </button>
+        </div>
+
+        <p id="logStatus" class="muted"
+          role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <h2>
+            My AI entries
+            <span class="count" id="entryCount">0</span>
+          </h2>
+          <p class="muted">
+            Entries are saved in this browser on this device,
+            not on a server.
+          </p>
+        </div>
+
+        <button id="exportEntries"
+          class="button small secondary" type="button">
+          Export entries ↓
+        </button>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-wrap">
+          Search entries
+          <input id="entrySearch" type="search"
+            placeholder="Search saved entries..."
+            aria-label="Search saved entries">
+        </label>
+      </div>
+
+      <div class="entry-list" id="entries"></div>
+
+      <p class="empty" id="entryEmpty">
+        No entries yet. Add your first one above!
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <span>
+      &copy; <span id="year"></span>
+      Anirudh Ramjee · Built with HTML, CSS &amp; JavaScript
+    </span>
+    <span>Still learning. Always building. ⚙️</span>
+  </footer>
+</div>
+</body>
+</html>
